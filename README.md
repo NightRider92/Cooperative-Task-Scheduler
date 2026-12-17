@@ -10,11 +10,7 @@ Unlike preemptive schedulers that forcefully interrupt running threads, a cooper
 Key Features
 
 • Zero Dynamic Allocation: Uses a statically allocated task pool (MAX_TASKS) to prevent heap fragmentation, making it suitable for resource-constrained environments.
+
 • Deterministic Execution: Tasks run sequentially in a predictable loop without unexpected context switches.
+
 • Lightweight API: Simple C-style function pointer interface (vTaskCreate, vTaskDelete, vTaskSchedulerDispatch) with minimal overhead.
-
-Prerequisites
-
-• C++ Compiler: Any modern C++ compiler supporting C++11 or newer (e.g., MSVC, GCC, Clang).
-• Platform: Windows (<Windows.h> included in the demo entry point) or easily portable to bare-metal microcontrollers (ARM Cortex-M, AVR, ESP32) by removing the Windows header.
-• IDE: Visual Studio 2022 or any C++ compatible editor.
