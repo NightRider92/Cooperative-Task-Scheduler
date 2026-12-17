@@ -1,23 +1,20 @@
 
-**Cooperative FIFO Task Scheduler**
+Cooperative Task Scheduler (C++)
 
-A lightweight C#/.NET implementation of a cooperative, non-preemptive task scheduler built around a First-In, First-Out (FIFO) execution model.
+A lightweight, static-memory C++ implementation of a cooperative, non-preemptive task scheduler designed for deterministic execution loops and embedded-style architectures.
 
-**Overview**
+Overview
 
-Unlike preemptive schedulers that forcefully interrupt running threads, a cooperative scheduler relies on tasks voluntarily yielding control back to the scheduler. Tasks are queued and processed strictly in the order they arrive (FIFO), ensuring predictable, deterministic execution without thread-contention overhead.
+Unlike preemptive schedulers that forcefully interrupt running threads, a cooperative scheduler relies on tasks voluntarily running to completion and returning control back to the main dispatch loop. Tasks are stored in a fixed-size array (vNodeMap) without dynamic heap allocation, ensuring predictable execution without memory fragmentation or thread-contention overhead.
 
-**Key Features**
+Key Features
 
-• FIFO Execution Order: Tasks are executed sequentially in the exact order they were scheduled.
+• Zero Dynamic Allocation: Uses a statically allocated task pool (MAX_TASKS) to prevent heap fragmentation, making it suitable for resource-constrained environments.
+• Deterministic Execution: Tasks run sequentially in a predictable loop without unexpected context switches.
+• Lightweight API: Simple C-style function pointer interface (vTaskCreate, vTaskDelete, vTaskSchedulerDispatch) with minimal overhead.
 
-• Cooperative Scheduling: Tasks run until completion or until they explicitly yield execution, avoiding unexpected context switches.
+Prerequisites
 
-• Lightweight & Deterministic: Ideal for single-threaded event loops, simulations, game loops, or embedded-style task management in .NET.
-
-**Prerequisites**
-
-• .NET SDK (compatible with .slnx solution format, e.g., .NET 9 or newer)
-• Visual Studio 2022 (17.10+) or JetBrains Rider
-
-**This project is open-source and available under the MIT License.**
+• C++ Compiler: Any modern C++ compiler supporting C++11 or newer (e.g., MSVC, GCC, Clang).
+• Platform: Windows (<Windows.h> included in the demo entry point) or easily portable to bare-metal microcontrollers (ARM Cortex-M, AVR, ESP32) by removing the Windows header.
+• IDE: Visual Studio 2022 or any C++ compatible editor.
