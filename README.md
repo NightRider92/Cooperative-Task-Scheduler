@@ -1,5 +1,5 @@
 
-Cooperative FIFO Task Scheduler
+**Cooperative FIFO Task Scheduler**
 
 A lightweight C#/.NET implementation of a cooperative, non-preemptive task scheduler built around a First-In, First-Out (FIFO) execution model.
 
