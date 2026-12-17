@@ -10,7 +10,9 @@ Unlike preemptive schedulers that forcefully interrupt running threads, a cooper
 **Key Features**
 
 • FIFO Execution Order: Tasks are executed sequentially in the exact order they were scheduled.
+
 • Cooperative Scheduling: Tasks run until completion or until they explicitly yield execution, avoiding unexpected context switches.
+
 • Lightweight & Deterministic: Ideal for single-threaded event loops, simulations, game loops, or embedded-style task management in .NET.
 
 **Prerequisites**
