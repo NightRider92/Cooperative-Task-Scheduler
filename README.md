@@ -24,7 +24,7 @@ Unlike preemptive schedulers that forcefully interrupt running threads, a cooper
 
 1. Clone the repository:bash
 git clone https://github.com/NightRider92/Cooperative-FIFO-Task-Scheduler.git
-Use code with caution.
+
 2. Open the solution:
 Open TaskScheduler.slnx in Visual Studio or run via CLI:bash
 dotnet build TaskScheduler.slnx
@@ -47,26 +47,12 @@ void Task2()
 	return;
 }
 
-void Task3()
-{
-	std::cout << "Task 3 has been executed\n";
-	return;
-}
-
-void Task4()
-{
-	std::cout << "Task 4 has been executed\n";
-	return;
-}
-
 int main()
 {
 	vTaskScheduler ts;
 	ts.vTaskCreate("Task 1", Task1);
 	ts.vTaskCreate("Task 2", Task2);
-	ts.vTaskCreate("Task 3", Task3);
-	ts.vTaskCreate("Task 4", Task4);
-
+	
 	while (1)
 	{			
 		ts.vTaskSchedulerDispatch();
