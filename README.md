@@ -31,34 +31,4 @@ dotnet build TaskScheduler.slnx
 dotnet run --project TaskScheduler
 Use code with caution.
 
-**Usage**
-
-#include <iostream>
-#include "vTaskScheduler.h"
-void Task1()
-{
-	std::cout << "Task 1 has been executed\n";
-	return;
-}
-
-void Task2()
-{
-	std::cout << "Task 2 has been executed\n";
-	return;
-}
-
-int main()
-{
-	vTaskScheduler ts;
-	ts.vTaskCreate("Task 1", Task1);
-	ts.vTaskCreate("Task 2", Task2);
-	
-	while (1)
-	{			
-		ts.vTaskSchedulerDispatch();
-	}
-	return 0;
-}
-
-**License**
-This project is open-source and available under the MIT License.
+**This project is open-source and available under the MIT License.**
