@@ -14,3 +14,7 @@ Key Features
 • Deterministic Execution: Tasks run sequentially in a predictable loop without unexpected context switches.
 
 • Lightweight API: Simple C-style function pointer interface (vTaskCreate, vTaskDelete, vTaskSchedulerDispatch) with minimal overhead.
+
+
+**License**
+This project is open-source and available under the MIT License.
