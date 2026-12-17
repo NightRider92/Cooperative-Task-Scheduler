@@ -20,15 +20,4 @@ Unlike preemptive schedulers that forcefully interrupt running threads, a cooper
 • .NET SDK (compatible with .slnx solution format, e.g., .NET 9 or newer)
 • Visual Studio 2022 (17.10+) or JetBrains Rider
 
-**Getting Started**
-
-1. Clone the repository:bash
-git clone https://github.com/NightRider92/Cooperative-FIFO-Task-Scheduler.git
-
-2. Open the solution:
-Open TaskScheduler.slnx in Visual Studio or run via CLI:bash
-dotnet build TaskScheduler.slnx
-dotnet run --project TaskScheduler
-Use code with caution.
-
 **This project is open-source and available under the MIT License.**
