@@ -1,9 +1,10 @@
 #pragma once
 #include <stdio.h>
 #include <stdlib.h>
+#include <string>
 
 struct vTaskNode {
-	unsigned short vIndex = 0;
-	const char* vName = nullptr;
+	uint32_t vID = 0;
+	std::string vName;
 	void (*vTaskFunc)() = nullptr;
 };

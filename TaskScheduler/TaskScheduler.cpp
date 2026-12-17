@@ -1,27 +1,26 @@
 #include <iostream>
 #include "vTaskScheduler.h"
-#include <Windows.h>
 void Task1()
 {
-	std::cout << "Task 1 has been executed\n";
+	printf("Task 1 has been executed\n");
 	return;
 }
 
 void Task2()
 {
-	std::cout << "Task 2 has been executed\n";
+	printf("Task 2 has been executed\n");
 	return;
 }
 
 void Task3()
 {
-	std::cout << "Task 3 has been executed\n";
+	printf("Task 3 has been executed\n");
 	return;
 }
 
 void Task4()
 {
-	std::cout << "Task 4 has been executed\n";
+	printf("Task 4 has been executed\n");
 	return;
 }
 
