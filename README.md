@@ -1,7 +1,7 @@
 
 **Cooperative Task Scheduler (C++)**
 
-A lightweight, static-memory C++ implementation of a cooperative, non-preemptive task scheduler designed for deterministic execution loops and embedded-style architectures.
+A simple lightweight, static-memory C++ implementation of a cooperative, non-preemptive task scheduler designed for deterministic execution loops and embedded-style architectures without multithreading support.
 
 **Overview**
 
@@ -18,3 +18,4 @@ Unlike preemptive schedulers that forcefully interrupt running threads, a cooper
 
 **License**
 This project is open-source and available under the MIT License.
+
